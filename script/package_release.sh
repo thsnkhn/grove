@@ -98,7 +98,9 @@ sign_app() {
     "$sparkle_framework"; do
     codesign --force --options runtime --timestamp --sign "$DEVELOPER_ID_APPLICATION" "$component"
   done
-  codesign --force --options runtime --timestamp --sign "$DEVELOPER_ID_APPLICATION" "$app_bundle"
+  codesign --force --options runtime --timestamp \
+    --entitlements "$ROOT_DIR/Grove/Grove.entitlements" \
+    --sign "$DEVELOPER_ID_APPLICATION" "$app_bundle"
   codesign --verify --deep --strict "$app_bundle"
 }
 
