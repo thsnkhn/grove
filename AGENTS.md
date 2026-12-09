@@ -232,6 +232,10 @@ Required private values must stay outside the repository:
 - Apple notarization credentials.
 - Sparkle EdDSA private key.
 
+The release signature uses `Grove/Grove.entitlements`. Hardened runtime apps need
+`com.apple.security.personal-information.calendars` or macOS silently denies
+Calendar access without a prompt. Reminders does not require it.
+
 Use `script/package_release.sh` only when preparing the package without the
 final GitHub publication step.
 

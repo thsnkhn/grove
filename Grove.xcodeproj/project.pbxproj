@@ -32,6 +32,7 @@
 		A10000000000000000000012 /* EventKitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitStore.swift; sourceTree = "<group>"; };
 		A10000000000000000000013 /* MCPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPServer.swift; sourceTree = "<group>"; };
 		A10000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000027 /* Grove.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Grove.entitlements; sourceTree = "<group>"; };
 		A10000000000000000000015 /* GroveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroveService.swift; sourceTree = "<group>"; };
 		A10000000000000000000016 /* GroveSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroveSettings.swift; sourceTree = "<group>"; };
 		A10000000000000000000017 /* GroveMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroveMenuView.swift; sourceTree = "<group>"; };
@@ -73,6 +74,7 @@
 				A10000000000000000000012 /* EventKitStore.swift */,
 				A10000000000000000000013 /* MCPServer.swift */,
 				A10000000000000000000014 /* Info.plist */,
+				A10000000000000000000027 /* Grove.entitlements */,
 				A10000000000000000000015 /* GroveService.swift */,
 				A10000000000000000000016 /* GroveSettings.swift */,
 				A10000000000000000000017 /* GroveMenuView.swift */,
@@ -219,6 +221,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = Grove;
 				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_ENTITLEMENTS = Grove/Grove.entitlements;
 				CURRENT_PROJECT_VERSION = 5;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Grove/Info.plist;
@@ -241,6 +244,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = Grove;
 				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_ENTITLEMENTS = Grove/Grove.entitlements;
 				CURRENT_PROJECT_VERSION = 5;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				GENERATE_INFOPLIST_FILE = NO;
